@@ -32,6 +32,12 @@ Then follow [the guide](docs/LAPTOP_GUIDE.md) from section 6.
 - Tested on two cars only (a 2002 Subaru Forester and a 2003 Chevy Tahoe).
 - The AI can be wrong. The app checks the data and cites the manual, but you are the mechanic.
 - Service manuals are copyrighted. The database you build is for your own use; don't share it.
+- Use the Home flow (Chat, then MODEL VERDICT on the Repair Plan screen) on a laptop. The newer wide-then-narrow
+  workflow (the Suspects screen and its automatic WIDE pass, called App Next while it was being built) matches the
+  case against owner-confirmed fixes on every make, which needs the full all-makes community data
+  ([cross_make.py](https://github.com/charlie-nolan/open-diag-cyberdeck/blob/main/app/cross_make.py)). A one-car
+  database leaves that evidence mostly empty, so set `"auto_wide": false` in `app/config.json` and use Chat and the
+  verdict instead.
 
 ## License
 
